@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Anil Gupta",
+    "blood_group": "O+",
+    "city": "Ambala",
+    "phone": "9876543210",
+    "available": true
+  },
+  {
+    "name": "Rohan Gupta",
+    "blood_group": "A+",
+    "city": "Karnal",
+    "phone": "9876543211",
+    "available": true
+  },
+  {
+    "name": "Sujan Subedi",
+    "blood_group": "B-",
+    "city": "Panipat",
+    "phone": "9876543212",
+    "available": false
+  },
+  {
+    "name": "Hirdent Rajbanshi",
+    "blood_group": "AB+",
+    "city": "Chandigarh",
+    "phone": "9876543213",
+    "available": true
+  },
+  {
+    "name": "Aryan Jha",
+    "blood_group": "O-",
+    "city": "Delhi",
+    "phone": "9876543214",
+    "available": true
+  },
+  {
+    "name": "Arjun Kumar",
+    "blood_group": "A-",
+    "city": "Karnal",
+    "phone": "9876543215",
+    "available": true
+  },
+  {
+    "name": "Meera Joshi",
+    "blood_group": "B+",
+    "city": "Ambala",
+    "phone": "9876543216",
+    "available": false
+  },
+  {
+    "name": "Karan Malhotra",
+    "blood_group": "O+",
+    "city": "Gurgaon",
+    "phone": "9876543217",
+    "available": true
+  },
+  {
+    "name": "Diya Patel",
+    "blood_group": "AB-",
+    "city": "Panipat",
+    "phone": "9876543218",
+    "available": true
+  },
+  {
+    "name": "Sameer Khan",
+    "blood_group": "A+",
+    "city": "Delhi",
+    "phone": "9876543219",
+    "available": true
+  }
+]

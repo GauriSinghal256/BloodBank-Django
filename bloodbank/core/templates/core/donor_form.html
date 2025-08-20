@@ -1,0 +1,9 @@
+{% extends 'core/base.html' %}
+{% block title %}Become a Donor{% endblock %}
+{% block content %}
+<h2>Become a Donor</h2>
+<form method="post" class="card">{% csrf_token %}
+  {{ form.as_p }}
+  <button class="btn">Save</button>
+</form>
+{% endblock %}

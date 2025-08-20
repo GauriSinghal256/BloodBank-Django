@@ -1,0 +1,56 @@
+{% extends 'core/base.html' %}
+{% block title %}Home · Blood Bank{% endblock %}
+{% block content %}
+
+<!-- Hospital Banner Above Both Cards -->
+<div style="margin-bottom:20px;">
+  <img src="/static/images/img1.jpg" alt="Hospital Banner"
+       style="width:100%;max-height:400px;object-fit:cover;
+              border-radius:12px;">
+</div>
+
+<section class="grid two">
+  <!-- Latest Donors -->
+  <div class="card">
+    <h2>🩸 Latest Donors</h2>
+    <ul class="list">
+      {% for d in latest_donors %}
+      <li class="row" style="justify-content:space-between;align-items:center;
+                             border-bottom:1px solid #1f2937;padding:8px 0;">
+        <div>
+          <strong>{{ d.name }}</strong><br>
+          <span class="muted">{{ d.blood_group }} • {{ d.city }}</span>
+        </div>
+        {% if d.available %}
+          <span class="pill">Available</span>
+        {% else %}
+          <span class="pill" style="background:#6b7280;">Unavailable</span>
+        {% endif %}
+      </li>
+      {% empty %}
+        <li class="muted">No donors yet.</li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <!-- Open Requests -->
+  <div class="card">
+    <h2>📢 Open Requests</h2>
+    <ul class="list">
+      {% for r in open_requests %}
+      <li class="row" style="justify-content:space-between;align-items:center;
+                             border-bottom:1px solid #1f2937;padding:8px 0;">
+        <div>
+          <strong>{{ r.patient_name }}</strong><br>
+          <span class="muted">{{ r.blood_group }} • {{ r.city }} • by {{ r.needed_by }}</span>
+        </div>
+        <a class="btn" style="padding:6px 12px;font-size:14px;" href="/match/{{ r.id }}/">Match</a>
+      </li>
+      {% empty %}
+        <li class="muted">No requests yet.</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% endblock %}

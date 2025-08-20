@@ -1,0 +1,27 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}Blood Bank{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'core/style.css' %}" />
+</head>
+<body>
+  <header class="container header">
+    <h1><a href="/">🩸 Blood Bank</a></h1>
+    <nav>
+      <a href="/donors/">Find Donors</a>
+      <a href="/donate/">Become a Donor</a>
+      <a href="/requests/">Requests</a>
+      <a href="/request/new/" class="btn">Request Blood</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="container footer">Made with ❤ using Django</footer>
+</body>
+</html>

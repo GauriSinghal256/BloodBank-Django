@@ -1,0 +1,13 @@
+{% extends 'core/base.html' %}
+{% block title %}Matches for {{ req.patient_name }}{% endblock %}
+{% block content %}
+<h2>Compatible Donors in {{ req.city }} for {{ req.patient_name }} ({{ req.blood_group }})</h2>
+<ul class="list">
+  {% for d in matches %}
+  <li><strong>{{ d.name }}</strong> — {{ d.blood_group }} — <a href="tel:{{ d.phone }}">{{ d.phone }}</a></li>
+  {% empty %}
+  <li>No compatible donors found in this city. Try searching all donors.</li>
+  {% endfor %}
+</ul>
+<a class="btn" href="/donors/">Browse All Donors</a>
+{% endblock %}
